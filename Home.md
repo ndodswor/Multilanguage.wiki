@@ -1,9 +1,6 @@
 # Multilanguage script
 This script allows site visitors to easily switch between displayed languages in a site using a dropdown by selecting the desired language's name. Page content and its translations must be created by the user.
 
-## Supported languages & their suffixes
-English (eng), Spanish (spa), Czetch (cze), Mandarin Chinese (zho), Korean (kor)German (deu), Finnish (fin), French (fra) Swedish (swe), Danish (dan), Dutch (nld), Japanese (jpn), Malay (msa), Portuguese (por), Russian (rus), Turkish (tur), and Hebrew (heb). If you wish to add more languages please consult the [Customization](#user-content-customization) section.
-
 ## How this script works
 This script creates a dropdown element from which visitors can select a language. Doing so sends them to a page with the same name and a suffix matching the selected language (_eng, _fra, etc.)
 
@@ -41,6 +38,9 @@ This script may not work with some Duda templates; if this is the case, set the 
 
 It is possible to put the multiLanguageRow class in a div in the main body of the site, but due to the way animated navigation works in Duda, this may cause the  dropdown not to load, so I recommend turning it off. To turn off animated navigation, go to design -> navigation -> customize (under desktop) -> settings 
 and set animated navigation to off.
+
+## Supported languages & their suffixes
+By default, this script supports the 20 most common languages used on the internet, as defined by [wikipedia](https://en.wikipedia.org/wiki/Languages_used_on_the_Internet), using the ISO 639-2/T format for three-letter suffixes. At the time of this writing, these are: Arabic (ara), Czetch (cze), German (deu), English (eng), French (fra), Greek (ell), Indonesian (ind), Japanese (jpn), Korean (kor), Persian (fas), Polish (pol), Vietnamese (vie), Portuguese (por), Spanish (spa), Swedish (swe), Turkish (tur), and Chinese (zho). If you wish to add more languages please consult the [Customization](#user-content-customization) section.
 
 ## Customization
 Add any languages you want in the 'MLV.languages' array (by suffix). They will appear on the site in the order they appear in this array. The default language will be the language that first loads for new visitors and the language assumed for the home page.
