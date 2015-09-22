@@ -2,7 +2,7 @@
 This script allows site visitors to easily switch between displayed languages in a site using a dropdown by selecting the desired language's name. Page content and its translations must be created by the user.
 
 ## Supported languages & their suffixes
-English (eng), Spanish (spa), Czetch (cze), Mandarin Chinese (zho), Korean (kor)German (deu), Finnish (fin), French (fra) Swedish (swe), Danish (dan), Dutch (nld), Japanese (jpn), Malay (msa), Portuguese (por), Russian (rus), Turkish (tur), and Hebrew (heb). If you wish to add more languages please consult the 'Customization' section.
+English (eng), Spanish (spa), Czetch (cze), Mandarin Chinese (zho), Korean (kor)German (deu), Finnish (fin), French (fra) Swedish (swe), Danish (dan), Dutch (nld), Japanese (jpn), Malay (msa), Portuguese (por), Russian (rus), Turkish (tur), and Hebrew (heb). If you wish to add more languages please consult the [Customization](#user-content-customization) section.
 
 ## How this script works
 This script creates a dropdown element from which visitors can select a language. Doing so sends them to a page with the same name and a suffix matching the selected language (_eng, _fra, etc.)
