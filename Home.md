@@ -20,7 +20,8 @@ When a user visits the site again after leaving, a cookie (with default duration
 4. Paste this script into the site's header (go to menu, then site settings, thenheader HTML)
 5. Add an HTML element in your site's header and footer and add the code: <div class='multiLanguageRow'></div> to it. Where you place this code is where the multilanguage dropdown will show. Please note that this will not show up in the header of the mobile site due to limitations of the platform.
 6. Set the navigation to display 'all items'; Go to design -> navigation -> customize (under desktop) -> settings and in the 'Number of visible desktop navigation items' dropdown, select 'all items'.
-7. Set the tablet navigation to 'side' (the icon with a darker half of the page)and the mobile navigation to 'slide', 'list' (the multiple boxes), or 'expanded' (the single box at the top right). Please refer to 'supportednavigation themes.png' in this repository if this is unclear; navigation styles with red borders are not supported.Change the MLV.languages array to contain the suffixes of languages of the pages you've added in the order you wish them to display
+7. Set the tablet navigation to 'side' (the icon with a darker half of the page)and the mobile navigation to 'slide', 'list' (the multiple boxes), or 'expanded' (the single box at the top right). Please refer to the below image if this is unclear; navigation styles with red borders are not supported. Change the MLV.languages array to contain the suffixes of languages of the pages you've added in the order you wish them to display.
+![supported-templates.png](https://github.com/ndodswor/Multilanguage/blob/master/supported%20navigation%20schemes.png?raw=true)
 8. Change the MLV.defaultLanguage variable to the suffix of the default language your site uses.
 
 ## TROUBLESHOOTING / REQUIREMENTS
@@ -46,4 +47,4 @@ Add any languages you want in the 'MLV.languages' array (by suffix). They will a
 
 if you wish to add additional languages, just add the language to the MLV.languageName associative array using the language suffix as a key; please refer to the existing languages in the array for examples. You can find a list of official ISO suffixes and language names on Wikipedia here:
 
-https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
+[List of ISO codes [Wikipedia]](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
