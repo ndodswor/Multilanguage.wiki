@@ -1,10 +1,10 @@
-# MULTILANGUAGE script for DUDAONE README
+# Multilanguage script
 This script allows site visitors to easily switch between displayed languages in a site using a dropdown by selecting the desired language's name. Page content and its translations must be created by the user.
 
-## SUPPORTED LANGUAGES & THEIR SUFFIXES
+## Supported languages & their suffixes
 English (eng), Spanish (spa), Czetch (cze), Mandarin Chinese (zho), Korean (kor)German (deu), Finnish (fin), French (fra) Swedish (swe), Danish (dan), Dutch (nld), Japanese (jpn), Malay (msa), Portuguese (por), Russian (rus), Turkish (tur), and Hebrew (heb). If you wish to add more languages please consult the 'Customization' section.
 
-## HOW THIS SCRIPT WORKS
+## How this script works
 This script creates a dropdown element from which visitors can select a language. Doing so sends them to a page with the same name and a suffix matching the selected language (_eng, _fra, etc.)
 
 The names in this dropdown will be displayed based on the suffix and order of languages listed in the MLV.languages array.
@@ -13,7 +13,7 @@ The script assumes that the home page was written in the language set in the MLV
 
 When a user visits the site again after leaving, a cookie (with default duration of one day) will direct them to the appropriate language home page.
 
-## HOW TO USE THIS SCRIPT
+## How to use this script
 1. Create a DudaOne site with pages in the default language
 2. Duplicate each of the pages once for each language you wish to add. You should end up with, for example, three 'home' pages if you want your site to have three languages. The page names can be whatever you wish (Incio, for example, would be a good name for the home page in spanish)
 3. Rename the page URLs for all of your site's pages (in manage pages, click the gear icon to the right of each page, then go to SEO & Settings and scroll down to 'page  URL') to match their equivalent page's URL, but followed by an underscore and then the language suffix. For example: the home page becomes home_spa, gallery_eng becomes gallery_spa, et cetera.) The visible names of the pages can be whatever you like; only the URLs need to be customized in this way.You can find a list of supported languages and their suffixes in the supported languages section above. Note: The default home page's URL is always 'home', and cannot be changed. 
@@ -24,7 +24,7 @@ When a user visits the site again after leaving, a cookie (with default duration
 ![supported-templates.png](https://github.com/ndodswor/Multilanguage/blob/master/supported%20navigation%20schemes.png?raw=true)
 8. Change the MLV.defaultLanguage variable to the suffix of the default language your site uses.
 
-## TROUBLESHOOTING / REQUIREMENTS
+## Troubleshooting / requirements
 This script should be added to the header HTML of the site.
 
 For this script to work properly, it is necessary for all pages of the site to have equivalent pages built for each other language, following the schema: pagename_languageID, so for example mypage_fr.
