@@ -45,6 +45,4 @@ and set animated navigation to off.
 ## Customization
 Add any languages you want in the 'MLV.languages' array (by suffix). They will appear on the site in the order they appear in this array. The default language will be the language that first loads for new visitors and the language assumed for the home page.
 
-if you wish to add additional languages, just add the language to the MLV.languageName associative array using the language suffix as a key; please refer to the existing languages in the array for examples. You can find a list of official ISO suffixes and language names on Wikipedia here:
-
-[List of ISO codes [Wikipedia]](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
+if you wish to add additional languages, just add the language to the MLV.languageName associative array using the language suffix as a key; please refer to the existing languages in the array for examples. You can find a list of official ISO suffixes and language names in the Wikipedia article [List of ISO 639-1 codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
