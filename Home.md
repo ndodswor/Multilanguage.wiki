@@ -40,7 +40,7 @@ It is possible to put the multiLanguageRow class in a div in the main body of th
 and set animated navigation to off.
 
 ## Supported languages & their suffixes
-By default, this script supports the 20 most common languages used on the internet, as defined by [wikipedia](https://en.wikipedia.org/wiki/Languages_used_on_the_Internet), using the ISO 639-2/T format for three-letter suffixes. At the time of this writing, these are: Arabic (ara), Czetch (cze), German (deu), English (eng), French (fra), Greek (ell), Indonesian (ind), Japanese (jpn), Korean (kor), Persian (fas), Polish (pol), Vietnamese (vie), Portuguese (por), Spanish (spa), Swedish (swe), Turkish (tur), and Chinese (zho). If you wish to add more languages please consult the [Customization](#user-content-customization) section.
+By default, this script supports the 20 most common languages used on the internet, as defined by [wikipedia](https://en.wikipedia.org/wiki/Languages_used_on_the_Internet), using the ISO 639-2/T format for three-letter suffixes. At the time of this writing, these are: Arabic (ara), Chinese (zho), Czetch (cze), German (deu), English (eng), French (fra), Greek (ell), Indonesian (ind), Japanese (jpn), Korean (kor), Persian (fas), Polish (pol), Vietnamese (vie), Portuguese (por), Spanish (spa), Swedish (swe), and Turkish (tur). If you wish to add more languages please consult the [Customization](#user-content-customization) section.
 
 ## Customization
 Add any languages you want in the 'MLV.languages' array (by suffix). They will appear on the site in the order they appear in this array. The default language will be the language that first loads for new visitors and the language assumed for the home page.
