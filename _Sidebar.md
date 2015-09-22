@@ -1,6 +1,6 @@
 [Introduction](#user-content-multilanguage-script)  
-[Supported Languages](#user-content-supported-languages--their-suffixes)  
 [How This Script Works](#user-content-how-this-script-works)  
 [How To Use This Script](#user-content-how-to-use-this-script)  
 [Troubleshooting / Requirements](#user-content-troubleshooting--requirements)  
+[Supported Languages](#user-content-supported-languages--their-suffixes)  
 [Customization](#user-content-customization)  
