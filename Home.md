@@ -20,7 +20,7 @@ When a user visits the site again after leaving, a cookie (with default duration
 4. Paste this script into the site's header (go to menu, then site settings, thenheader HTML)
 5. Add an HTML element in your site's header and footer and add the code: <div class='multiLanguageRow'></div> to it. Where you place this code is where the multilanguage dropdown will show. Please note that this will not show up in the header of the mobile site due to limitations of the platform.
 6. Set the navigation to display 'all items'; Go to design -> navigation -> customize (under desktop) -> settings and in the 'Number of visible desktop navigation items' dropdown, select 'all items'.
-7. Set the tablet navigation to 'side' (the icon with a darker half of the page)and the mobile navigation to 'slide', 'list' (the multiple boxes), or 'expanded' (the single box at the top right). Please refer to the below image if this is unclear; navigation styles with red borders are not supported. Change the MLV.languages array to contain the suffixes of languages of the pages you've added in the order you wish them to display.
+7. Set the tablet navigation to 'side' (the icon with a darker half of the page)and the mobile navigation to 'slide', 'list' (the multiple boxes), or 'expanded' (the single box at the top right). Please refer to the below image if this is unclear; navigation styles with red borders are not supported. Change the MLV.languages array to contain the suffixes of languages of the pages you've added in the order you wish them to display.  
 ![supported-templates.png](https://github.com/ndodswor/Multilanguage/blob/master/supported%20navigation%20schemes.png?raw=true)
 8. Change the MLV.defaultLanguage variable to the suffix of the default language your site uses.
 
