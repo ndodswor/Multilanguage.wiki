@@ -10,6 +10,8 @@ The script assumes that the home page was written in the language set in the MLV
 
 When a user visits the site again after leaving, a cookie (with default duration of one day) will direct them to the appropriate language home page.
 
+Please note that this script does not work with eCommerce or Blogs.
+
 ## How to use this script
 1. Create a DudaOne site with pages in the default language
 2. Duplicate each of the pages once for each language you wish to add. You should end up with, for example, three 'home' pages if you want your site to have three languages. The page names can be whatever you wish (Incio, for example, would be a good name for the home page in spanish)
@@ -38,6 +40,8 @@ This script may not work with some Duda templates; if this is the case, set the 
 
 It is possible to put the multiLanguageRow class in a div in the main body of the site, but due to the way animated navigation works in Duda, this may cause the  dropdown not to load, so I recommend turning it off. To turn off animated navigation, go to design -> navigation -> customize (under desktop) -> settings 
 and set animated navigation to off.
+
+Please note that this script does not work with eCommerce or Blogs.
 
 ## Supported languages & their suffixes
 By default, this script supports the 20 most common languages used on the internet, as defined by [wikipedia](https://en.wikipedia.org/wiki/Languages_used_on_the_Internet), using the ISO 639-2/T format for three-letter suffixes. At the time of this writing, these are: Arabic (ara), Chinese (zho), Czetch (cze), German (deu), English (eng), French (fra), Greek (ell), Indonesian (ind), Japanese (jpn), Korean (kor), Persian (fas), Polish (pol), Vietnamese (vie), Portuguese (por), Spanish (spa), Swedish (swe), and Turkish (tur). If you wish to add more languages please consult the [Customization](#user-content-customization) section.
